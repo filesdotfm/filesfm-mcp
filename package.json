@@ -1,0 +1,57 @@
+{
+  "name": "filesfm-mcp",
+  "version": "1.2.0",
+  "description": "Local stdio bridge to the official hosted Files.fm MCP server (https://files.fm/mcp) for AI assistants.",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "files.fm",
+    "filesfm",
+    "cloud-storage",
+    "file-sharing",
+    "eu-cloud",
+    "dms",
+    "stdio",
+    "bridge"
+  ],
+  "homepage": "https://files.fm/api.php",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/filesdotfm/filesfm-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/filesdotfm/filesfm-mcp/issues"
+  },
+  "license": "MIT",
+  "author": "Files.fm",
+  "type": "module",
+  "mcpName": "io.github.filesdotfm/filesfm",
+  "bin": {
+    "filesfm-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "logo.png"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "start": "node dist/index.js",
+    "smoke": "node test/smoke.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}

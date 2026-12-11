@@ -1,0 +1,54 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.filesdotfm/filesfm",
+  "title": "Files.fm",
+  "description": "Official Files.fm MCP: find, read, upload, organize files and manage DMS records and calendars.",
+  "version": "1.2.0",
+  "websiteUrl": "https://files.fm/api.php",
+  "repository": {
+    "url": "https://github.com/filesdotfm/filesfm-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://files.fm/images/logo/rebranded/favicon-192x192px.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://files.fm/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "filesfm-mcp",
+      "version": "1.2.0",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "FILESFM_USER_ID",
+          "description": "Files.fm user ID of your API key (from https://files.fm/account#api_keys). Optional: without it only the public documentation tools work.",
+          "isRequired": false,
+          "format": "string"
+        },
+        {
+          "name": "FILESFM_API_TOKEN",
+          "description": "Files.fm API token of type API or ALL. Sent as Authorization: Bearer <user id>:<API token>.",
+          "isRequired": false,
+          "format": "string",
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

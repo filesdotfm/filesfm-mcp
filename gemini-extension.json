@@ -1,0 +1,10 @@
+{
+  "name": "filesfm",
+  "version": "1.2.0",
+  "description": "Files.fm EU cloud storage: find, read, upload and organize files, and work with DMS records and calendars.",
+  "mcpServers": {
+    "filesfm": {
+      "httpUrl": "https://files.fm/mcp"
+    }
+  }
+}
