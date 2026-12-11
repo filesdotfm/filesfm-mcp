@@ -1,7 +1,7 @@
 {
   "name": "filesfm",
   "displayName": "Files.fm",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Connect Cursor to Files.fm EU cloud storage: find, read, upload and organize files, and work with DMS records and calendars.",
   "author": {
     "name": "Files.fm",

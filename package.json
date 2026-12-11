@@ -1,6 +1,6 @@
 {
   "name": "filesfm-mcp",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Local stdio bridge to the official hosted Files.fm MCP server (https://files.fm/mcp) for AI assistants.",
   "keywords": [
     "mcp",
